@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wibdcent.github.io/index-ssl-mk-com/sitemap.xml
